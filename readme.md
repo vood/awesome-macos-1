@@ -777,6 +777,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [HelperX](https://github.com/HelperXApp/HelperX) - All-in-one Utility and Productivity Software for macOS. ![Free][free] and ![Dollar][mon]
 - [Freeter](https://freeter.io/) - Gather everything you need for work in one place, organized by projects and workflows, and have a quick access to them. ![Open Source][oss]
 - [Paste](https://pasteapp.io/) - Keep, search, and organize everything you copy across all your devices. ![Dollar][mon]
+- [AI Dictation](https://aidictation.com/) - Speech-to-text dictation that auto-switches between offline and online engines, with AI cleanup that removes filler words, fixes grammar, and formats text per app. Free & ![Dollar][mon]
 
 ### Programming Languages
 
